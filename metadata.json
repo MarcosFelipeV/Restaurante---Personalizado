@@ -1,0 +1,8 @@
+{
+  "name": "Remix MesaCheia — Cardápio e Pedidos (Protótipo ProboHub)",
+  "description": "Web app instalável de cardápio, carrinho, pedidos, gestão de mesas e painel administrativo para restaurantes populares. Protótipo teste da ProboHub (https://probohubapp.com.br).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
